@@ -1,0 +1,4 @@
+interface:
+  display_name: "What I Promised"
+  short_description: "Find promises, sync clear ones to Notion, then route next actions"
+  default_prompt: "Look at what I said today across meetings, Slack, email, and iMessage; extract what I promised I would do; sync clear open commitments into the Notion task database Promise Inbox after deduping; then ask me to route each item as done, schedule, codex, backlog, or drop before creating calendar events, running follow-up work, or closing/dropping tasks."
