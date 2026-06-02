@@ -1,6 +1,6 @@
 # AI Automation Skills
 
-Ten shareable Claude Code and Codex skills for running a practical daily AI
+Nine shareable Claude Code and Codex skills for running a practical daily AI
 automation loop: prioritize, automate, publish, and reflect.
 
 ## Included Skills
@@ -21,9 +21,7 @@ automation loop: prioritize, automate, publish, and reflect.
    preparing replies, and drafting posts.
 8. `release-notes` - review recent commits and prepare custom updates for each
    affected audience.
-9. `add-cf-skills` - sanitize and publish reusable skills into a public skills
-   library.
-10. `daily-chronicle` - build a chronological day timeline from messages,
+9. `daily-chronicle` - build a chronological day timeline from messages,
    meetings, calendar, email, and agent work.
 
 ## Install Manually
@@ -81,4 +79,3 @@ environment.
 ## License
 
 MIT.
-
