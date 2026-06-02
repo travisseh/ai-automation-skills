@@ -17,7 +17,7 @@ These tiers define his life priorities. Higher-tier items get a baseline advanta
 2. **Income Protection & Growth** — ExampleCo (day job) + ClaudeFluent (side venture, growing fast). Whatever keeps the lights on and builds wealth.
 3. **Financial & Strategic Thinking** — Big picture: career strategy, financial planning, opportunity evaluation. Highest-leverage when it happens, but never urgent.
 4. **Family Thriving** — Quality time, marriage nurturing, engaged fatherhood. Date nights, being present.
-5. **Service & Service** — Second counselor (Sundays + Wednesdays). Parents, family service.
+5. **Community & Service** — Volunteer duties, service commitments, and family support.
 6. **ReviewCo & Work Excellence** — Sell mode. 10 hr/week cap. Keep customers happy.
 7. **Personal Health** — Exercise, sleep, mental health. Force multiplier. Non-negotiable minimums.
 
